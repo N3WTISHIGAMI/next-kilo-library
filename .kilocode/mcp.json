@@ -10,6 +10,10 @@
     "Prisma-Remote": {
       "url": "https://mcp.prisma.io/mcp"
     },
+     "Prisma-Local": {
+      "command": "npx",
+      "args": ["-y", "prisma", "mcp"]
+    },
     "context7": {
       "type": "streamable-http",
       "url": "https://mcp.context7.com/mcp"
